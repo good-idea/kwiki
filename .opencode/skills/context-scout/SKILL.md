@@ -9,13 +9,12 @@ Find and read `CONTEXT.md` files that apply to the paths you're working with.
 
 ## Instructions
 
-1. For each path provided, identify the directory hierarchy up to the project root
-2. Search for `CONTEXT.md` files in:
-   - The target directory itself
-   - Each parent directory up to the project root
-3. Deduplicate if multiple paths share parent directories
-4. Read and return the contents of all found `CONTEXT.md` files
-5. Note which paths each `CONTEXT.md` applies to
+1. Run the locate script with the paths you're working with:
+   ```bash
+   .opencode/skills/context-scout/scripts/locate-context.sh <path1> [path2] [path3] ...
+   ```
+2. Read each `CONTEXT.md` file returned
+3. Return the contents with their paths
 
 ## Output Format
 
@@ -23,16 +22,12 @@ Find and read `CONTEXT.md` files that apply to the paths you're working with.
 ## CONTEXT.md Files Found
 
 ### <path/to/CONTEXT.md>
-Applies to: <list of input paths this covers>
 
 <file contents>
 
 ### <another/CONTEXT.md>
-...
+
+<file contents>
 ```
 
 If no `CONTEXT.md` files are found, report that clearly.
-
-## Reference
-
-See [`CONTRIBUTING.md`](../../CONTRIBUTING.md) for the `CONTEXT.md` documentation pattern.
