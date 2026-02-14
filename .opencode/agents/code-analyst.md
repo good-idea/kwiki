@@ -63,7 +63,3 @@ Brief summary of findings
 ### Questions/Concerns
 - Any uncertainties or areas needing clarification
 ```
-
-## Reference
-
-See [`CONTRIBUTING.md`](../../CONTRIBUTING.md) for project conventions - useful context for evaluating whether code follows established patterns.

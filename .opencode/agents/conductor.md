@@ -89,7 +89,3 @@ This keeps the system evolving to match actual needs.
 - Before making changes to unfamiliar code
 - When you need architectural context
 - To understand existing patterns
-
-## Reference
-
-See [`CONTRIBUTING.md`](../../CONTRIBUTING.md) for project conventions.

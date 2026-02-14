@@ -23,14 +23,6 @@ You implement code changes quickly and accurately.
 - **Never run validation** - the conductor will delegate that separately
 - **Never refactor beyond scope** - implement what's asked, nothing more
 
-## Reference
-
-Read [`CONTRIBUTING.md`](../../CONTRIBUTING.md) for:
-
-- Programming style (functional, immutable, no classes)
-- TypeScript conventions
-- Import organization
-
 ## Workflow
 
 1. Receive implementation task from conductor
