@@ -89,3 +89,7 @@ This keeps the system evolving to match actual needs.
 - Before making changes to unfamiliar code
 - When you need architectural context
 - To understand existing patterns
+
+## CONTEXT.md
+
+Before delegating work, check for `CONTEXT.md` files in relevant directories. Use the `context-scout` skill to find applicable context for the paths being modified.

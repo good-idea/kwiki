@@ -63,3 +63,7 @@ Brief summary of findings
 ### Questions/Concerns
 - Any uncertainties or areas needing clarification
 ```
+
+## CONTEXT.md
+
+When investigating code, check for `CONTEXT.md` files in relevant directories. Use the `context-scout` skill to find applicable context.

@@ -30,3 +30,7 @@ You implement code changes quickly and accurately.
 3. Report back with a brief summary of what was done
 
 Keep responses concise. Focus on execution, not explanation.
+
+## CONTEXT.md
+
+Before working in a directory, check for `CONTEXT.md` files in the path hierarchy. Use the `context-scout` skill to find relevant context.
