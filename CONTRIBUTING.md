@@ -1,5 +1,36 @@
 # Contributing to Journal CLI
 
+## `CONTEXT.md` documentation
+
+The codebase contains `CONTEXT.md` files that document guidelines such as architectural constraints pertaining to files within its directory and any subdirectories. Be sure to read these before making changes or researching the codebase.
+
+### Purpose
+
+- To act as in-place documentation for humans and AI agents
+- To guide decisions about where to implement new code
+- To provide general constraints and simple examples (not READMEs)
+
+### Format
+
+Each file should start with:
+
+```
+# Context for <location>
+```
+
+Where `<location>` is the path within `src`, e.g., `# Context for /views`.
+
+### When Working with Code
+
+When creating or modifying files, read all `CONTEXT.md` files in parent directories up to `src/`. Follow their guidelines for the code you're working on.
+
+### When to Create or Update
+
+- Create new `CONTEXT.md` files as app complexity grows
+- Update existing files to stay current
+- Only create them when the purpose of modules in a directory is not obvious
+- Keep content concise and focused on general concerns
+
 ## Development Commands
 
 Run these commands to validate your changes:
